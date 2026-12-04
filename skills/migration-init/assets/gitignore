@@ -1,0 +1,7 @@
+# Extract and load output: personal data, never committed
+data/
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/

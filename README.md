@@ -23,7 +23,7 @@ The nine `migration-*` skills are one set for an engineer who uses an AI coding 
 
 ```sh
 # Install the whole set
-npx skills add agentgill/open-skills --skill migration-init --skill migration-discover --skill migration-extract --skill migration-decisions --skill migration-identity --skill migration-load --skill migration-review-files --skill migration-cutover --skill migration-retrospective
+npx skills add agentgill/open-skills --skill migration-init --skill migration-discover --skill migration-extract --skill migration-decisions --skill migration-identity --skill migration-load --skill migration-review-files --skill migration-cutover --skill migration-retrospective --skill change-management
 ```
 
 ## Installation
